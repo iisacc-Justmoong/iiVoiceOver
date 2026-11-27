@@ -3,16 +3,14 @@
 iiVoiceOver's own code is MIT. Native dependencies and voice assets
 retain their separate licenses. No Python runtime or Qt library is required.
 
-| Component | Pinned source | License / notice |
-| --- | --- | --- |
-| Native libpiper | OHF-Voice/piper1-gpl `619f513580c04dff5ef9a680f6f3f6979ed94d2e` | GPL-3.0, upstream `COPYING` |
-| eSpeak NG | espeak-ng/espeak-ng `212928b394a96e8fd2096616bfd54e17845c48f6` | GPL-3.0-or-later, upstream `COPYING`; language data retain upstream terms |
-| ucd-tools | Included in the pinned eSpeak NG source | Upstream `COPYING` and Unicode `COPYING.UCD` notices |
-| Open JTalk frontend | tsukumijima/open_jtalk `4a1ef70897689d2ee6b8f9be35454a3a4b15b289` | Upstream BSD / MeCab notices, copied from the native dependency |
-| ONNX Runtime | Microsoft 1.22.0 native CPU distribution | MIT, `LICENSE`, `ThirdPartyNotices.txt`, `Privacy.md` |
-| nlohmann/json 3.11.2 | Header supplied by pinned libpiper | MIT; Niels Lohmann; installed `nlohmann-json-MIT.txt` and header notices |
-| uni-algo | Header supplied by pinned libpiper | Public domain or MIT; full installed header notice |
-| en_US-ljspeech-medium | rhasspy/piper-voices `c10ece1aade47bb51c153c893d14e5bf8e5b7117` | Repository metadata: MIT; voice MODEL_CARD: public-domain LJ Speech data, trained from scratch |
+- Component: Native libpiper; Pinned source: OHF-Voice/piper1-gpl `619f513580c04dff5ef9a680f6f3f6979ed94d2e`; License / notice: GPL-3.0, upstream `COPYING`
+- Component: eSpeak NG; Pinned source: espeak-ng/espeak-ng `212928b394a96e8fd2096616bfd54e17845c48f6`; License / notice: GPL-3.0-or-later, upstream `COPYING`; language data retain upstream terms
+- Component: ucd-tools; Pinned source: Included in the pinned eSpeak NG source; License / notice: Upstream `COPYING` and Unicode `COPYING.UCD` notices
+- Component: Open JTalk frontend; Pinned source: tsukumijima/open_jtalk `4a1ef70897689d2ee6b8f9be35454a3a4b15b289`; License / notice: Upstream BSD / MeCab notices, copied from the native dependency
+- Component: ONNX Runtime; Pinned source: Microsoft 1.22.0 native CPU distribution; License / notice: MIT, `LICENSE`, `ThirdPartyNotices.txt`, `Privacy.md`
+- Component: nlohmann/json 3.11.2; Pinned source: Header supplied by pinned libpiper; License / notice: MIT; Niels Lohmann; installed `nlohmann-json-MIT.txt` and header notices
+- Component: uni-algo; Pinned source: Header supplied by pinned libpiper; License / notice: Public domain or MIT; full installed header notice
+- Component: en_US-ljspeech-medium; Pinned source: rhasspy/piper-voices `c10ece1aade47bb51c153c893d14e5bf8e5b7117`; License / notice: Repository metadata: MIT; voice MODEL_CARD: public-domain LJ Speech data, trained from scratch
 
 The voice is an English single-speaker model. Its upstream model card and
 source/hashes are preserved in `models/` and installed with the package.

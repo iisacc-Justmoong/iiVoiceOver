@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "THIRD_PARTY_NOTICES.md",
-    "sha256": "ac1fa0f89cbe1fe606221205c7a73806173648f30247cbf903aead5c0efd02b4",
-    "bytes": 2465,
-    "line_count": 32,
+    "sha256": "2bcd88b08aa4082322d420450010f171012b2426904add674e735b035557f7b9",
+    "bytes": 2716,
+    "line_count": 30,
     "encoding": "utf-8",
     "language": "en"
   },
@@ -54,84 +54,79 @@
     },
     {
       "id": "b000005",
-      "kind": "table",
       "start_line": 6,
-      "end_line": 15,
-      "raw": "| Component | Pinned source | License / notice |\n| --- | --- | --- |\n| Native libpiper | OHF-Voice/piper1-gpl `619f513580c04dff5ef9a680f6f3f6979ed94d2e` | GPL-3.0, upstream `COPYING` |\n| eSpeak NG | espeak-ng/espeak-ng `212928b394a96e8fd2096616bfd54e17845c48f6` | GPL-3.0-or-later, upstream `COPYING`; language data retain upstream terms |\n| ucd-tools | Included in the pinned eSpeak NG source | Upstream `COPYING` and Unicode `COPYING.UCD` notices |\n| Open JTalk frontend | tsukumijima/open_jtalk `4a1ef70897689d2ee6b8f9be35454a3a4b15b289` | Upstream BSD / MeCab notices, copied from the native dependency |\n| ONNX Runtime | Microsoft 1.22.0 native CPU distribution | MIT, `LICENSE`, `ThirdPartyNotices.txt`, `Privacy.md` |\n| nlohmann/json 3.11.2 | Header supplied by pinned libpiper | MIT; Niels Lohmann; installed `nlohmann-json-MIT.txt` and header notices |\n| uni-algo | Header supplied by pinned libpiper | Public domain or MIT; full installed header notice |\n| en_US-ljspeech-medium | rhasspy/piper-voices `c10ece1aade47bb51c153c893d14e5bf8e5b7117` | Repository metadata: MIT; voice MODEL_CARD: public-domain LJ Speech data, trained from scratch |\n",
-      "columns": [
-        "Component",
-        "Pinned source",
-        "License / notice"
-      ],
-      "rows": [
-        [
-          "Native libpiper",
-          "OHF-Voice/piper1-gpl `619f513580c04dff5ef9a680f6f3f6979ed94d2e`",
-          "GPL-3.0, upstream `COPYING`"
-        ],
-        [
-          "eSpeak NG",
-          "espeak-ng/espeak-ng `212928b394a96e8fd2096616bfd54e17845c48f6`",
-          "GPL-3.0-or-later, upstream `COPYING`; language data retain upstream terms"
-        ],
-        [
-          "ucd-tools",
-          "Included in the pinned eSpeak NG source",
-          "Upstream `COPYING` and Unicode `COPYING.UCD` notices"
-        ],
-        [
-          "Open JTalk frontend",
-          "tsukumijima/open_jtalk `4a1ef70897689d2ee6b8f9be35454a3a4b15b289`",
-          "Upstream BSD / MeCab notices, copied from the native dependency"
-        ],
-        [
-          "ONNX Runtime",
-          "Microsoft 1.22.0 native CPU distribution",
-          "MIT, `LICENSE`, `ThirdPartyNotices.txt`, `Privacy.md`"
-        ],
-        [
-          "nlohmann/json 3.11.2",
-          "Header supplied by pinned libpiper",
-          "MIT; Niels Lohmann; installed `nlohmann-json-MIT.txt` and header notices"
-        ],
-        [
-          "uni-algo",
-          "Header supplied by pinned libpiper",
-          "Public domain or MIT; full installed header notice"
-        ],
-        [
-          "en_US-ljspeech-medium",
-          "rhasspy/piper-voices `c10ece1aade47bb51c153c893d14e5bf8e5b7117`",
-          "Repository metadata: MIT; voice MODEL_CARD: public-domain LJ Speech data, trained from scratch"
-        ]
+      "end_line": 13,
+      "raw": "- Component: Native libpiper; Pinned source: OHF-Voice/piper1-gpl `619f513580c04dff5ef9a680f6f3f6979ed94d2e`; License / notice: GPL-3.0, upstream `COPYING`\n- Component: eSpeak NG; Pinned source: espeak-ng/espeak-ng `212928b394a96e8fd2096616bfd54e17845c48f6`; License / notice: GPL-3.0-or-later, upstream `COPYING`; language data retain upstream terms\n- Component: ucd-tools; Pinned source: Included in the pinned eSpeak NG source; License / notice: Upstream `COPYING` and Unicode `COPYING.UCD` notices\n- Component: Open JTalk frontend; Pinned source: tsukumijima/open_jtalk `4a1ef70897689d2ee6b8f9be35454a3a4b15b289`; License / notice: Upstream BSD / MeCab notices, copied from the native dependency\n- Component: ONNX Runtime; Pinned source: Microsoft 1.22.0 native CPU distribution; License / notice: MIT, `LICENSE`, `ThirdPartyNotices.txt`, `Privacy.md`\n- Component: nlohmann/json 3.11.2; Pinned source: Header supplied by pinned libpiper; License / notice: MIT; Niels Lohmann; installed `nlohmann-json-MIT.txt` and header notices\n- Component: uni-algo; Pinned source: Header supplied by pinned libpiper; License / notice: Public domain or MIT; full installed header notice\n- Component: en_US-ljspeech-medium; Pinned source: rhasspy/piper-voices `c10ece1aade47bb51c153c893d14e5bf8e5b7117`; License / notice: Repository metadata: MIT; voice MODEL_CARD: public-domain LJ Speech data, trained from scratch\n",
+      "kind": "list",
+      "items": [
+        {
+          "marker": "-",
+          "text": "Component: Native libpiper; Pinned source: OHF-Voice/piper1-gpl `619f513580c04dff5ef9a680f6f3f6979ed94d2e`; License / notice: GPL-3.0, upstream `COPYING`",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "Component: eSpeak NG; Pinned source: espeak-ng/espeak-ng `212928b394a96e8fd2096616bfd54e17845c48f6`; License / notice: GPL-3.0-or-later, upstream `COPYING`; language data retain upstream terms",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "Component: ucd-tools; Pinned source: Included in the pinned eSpeak NG source; License / notice: Upstream `COPYING` and Unicode `COPYING.UCD` notices",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "Component: Open JTalk frontend; Pinned source: tsukumijima/open_jtalk `4a1ef70897689d2ee6b8f9be35454a3a4b15b289`; License / notice: Upstream BSD / MeCab notices, copied from the native dependency",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "Component: ONNX Runtime; Pinned source: Microsoft 1.22.0 native CPU distribution; License / notice: MIT, `LICENSE`, `ThirdPartyNotices.txt`, `Privacy.md`",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "Component: nlohmann/json 3.11.2; Pinned source: Header supplied by pinned libpiper; License / notice: MIT; Niels Lohmann; installed `nlohmann-json-MIT.txt` and header notices",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "Component: uni-algo; Pinned source: Header supplied by pinned libpiper; License / notice: Public domain or MIT; full installed header notice",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "Component: en_US-ljspeech-medium; Pinned source: rhasspy/piper-voices `c10ece1aade47bb51c153c893d14e5bf8e5b7117`; License / notice: Repository metadata: MIT; voice MODEL_CARD: public-domain LJ Speech data, trained from scratch",
+          "checked": null
+        }
       ]
     },
     {
       "id": "b000006",
       "kind": "blank",
-      "start_line": 16,
-      "end_line": 16,
+      "start_line": 14,
+      "end_line": 14,
       "raw": "\n"
     },
     {
       "id": "b000007",
       "kind": "paragraph",
-      "start_line": 17,
-      "end_line": 22,
+      "start_line": 15,
+      "end_line": 20,
       "raw": "The voice is an English single-speaker model. Its upstream model card and\nsource/hashes are preserved in `models/` and installed with the package.\nThe dataset identifies its text, recordings and annotations as public domain:\n<https://keithito.com/LJ-Speech-Dataset/>. The model card is preserved from\n<https://huggingface.co/rhasspy/piper-voices/blob/c10ece1aade47bb51c153c893d14e5bf8e5b7117/en/en_US/ljspeech/medium/MODEL_CARD>.\nOther Piper voices have independent terms and are not licensed by this notice.\n"
     },
     {
       "id": "b000008",
       "kind": "blank",
-      "start_line": 23,
-      "end_line": 23,
+      "start_line": 21,
+      "end_line": 21,
       "raw": "\n"
     },
     {
       "id": "b000009",
       "kind": "paragraph",
-      "start_line": 24,
-      "end_line": 32,
+      "start_line": 22,
+      "end_line": 30,
       "raw": "The build downloads native dependency sources and SHA-256-verified inference\nand model archives. `cmake/PatchPiper.cmake` makes these local libpiper changes:\nexception-safe construction, disabling ONNX telemetry after environment\ncreation, UTF-8 conversion of ONNX paths on Windows, C++23 compilation, and\nrestricting native ONNX library lookup to the supplied distribution.\nRebuilding this repository applies the same patch. Fetched sources remain in\n`build/`; upstream notices install under `share/licenses/iiVoiceOver/`.\nOpen JTalk is built by libpiper, but this initial API accepts only\neSpeak-phonemized voice configurations.\n"
     }
   ],
@@ -157,58 +152,7 @@
     ],
     "commands": [],
     "links": [],
-    "tables": [
-      {
-        "block_id": "b000005",
-        "columns": [
-          "Component",
-          "Pinned source",
-          "License / notice"
-        ],
-        "rows": [
-          [
-            "Native libpiper",
-            "OHF-Voice/piper1-gpl `619f513580c04dff5ef9a680f6f3f6979ed94d2e`",
-            "GPL-3.0, upstream `COPYING`"
-          ],
-          [
-            "eSpeak NG",
-            "espeak-ng/espeak-ng `212928b394a96e8fd2096616bfd54e17845c48f6`",
-            "GPL-3.0-or-later, upstream `COPYING`; language data retain upstream terms"
-          ],
-          [
-            "ucd-tools",
-            "Included in the pinned eSpeak NG source",
-            "Upstream `COPYING` and Unicode `COPYING.UCD` notices"
-          ],
-          [
-            "Open JTalk frontend",
-            "tsukumijima/open_jtalk `4a1ef70897689d2ee6b8f9be35454a3a4b15b289`",
-            "Upstream BSD / MeCab notices, copied from the native dependency"
-          ],
-          [
-            "ONNX Runtime",
-            "Microsoft 1.22.0 native CPU distribution",
-            "MIT, `LICENSE`, `ThirdPartyNotices.txt`, `Privacy.md`"
-          ],
-          [
-            "nlohmann/json 3.11.2",
-            "Header supplied by pinned libpiper",
-            "MIT; Niels Lohmann; installed `nlohmann-json-MIT.txt` and header notices"
-          ],
-          [
-            "uni-algo",
-            "Header supplied by pinned libpiper",
-            "Public domain or MIT; full installed header notice"
-          ],
-          [
-            "en_US-ljspeech-medium",
-            "rhasspy/piper-voices `c10ece1aade47bb51c153c893d14e5bf8e5b7117`",
-            "Repository metadata: MIT; voice MODEL_CARD: public-domain LJ Speech data, trained from scratch"
-          ]
-        ]
-      }
-    ]
+    "tables": []
   },
   "provenance": {
     "generator": "workspace-docs",
